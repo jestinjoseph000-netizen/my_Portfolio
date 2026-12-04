@@ -12,8 +12,8 @@ export const profile = {
   firstName: 'Jestin',
   title: 'Software Developer',
   tagline: 'Flutter · Full-Stack · Exploring AI',
-  email: 'you@example.com',
-  linkedin: '#', // https://www.linkedin.com/in/your-profile
+  email: 'jestinjoseph000@gmail.com',
+  linkedin: 'https://www.linkedin.com/in/jestin-p-j-9368492b7 ', // https://www.linkedin.com/in/your-profile
   github: '#', // https://github.com/your-username
   heroPhoto: '/images/profile.jpg', // e.g. '/images/me.jpg'  (blob in the hero)
   aboutPhoto: '/images/profile.jpg', // e.g. '/images/me-portrait.jpg'  (4:5 portrait in About)
