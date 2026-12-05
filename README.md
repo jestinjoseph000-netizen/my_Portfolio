@@ -21,13 +21,19 @@ Everything you'll want to change is in **`src/data/content.js`**:
 
 | What | Where |
 | --- | --- |
-| Name, email, LinkedIn, GitHub | `profile` |
-| Hero photo (blob) and About portrait (4:5) | `profile.heroPhoto`, `profile.aboutPhoto` |
-| About text and stats | `about` |
+| Name, email, LinkedIn, GitHub, resume path | `profile` |
+| Hero photo, its crop position, and the About portrait (4:5) | `profile.heroPhoto`, `profile.heroPhotoPosition`, `profile.aboutPhoto` |
+| About text, quick facts and stats | `about` |
+| "What I do" cards | `services` |
 | Skills, logos and card colours | `skills` |
 | Projects (rotating ring) | `projects` |
 | Experience and education timeline | `journey` |
 | Certificates (stacking deck) | `certs` |
+| Contact details | `contact` |
+
+**Resume:** put `resume.pdf` in `public/` and the Resume button downloads it.
+
+**Hero code window:** edit the `SNIPS` array at the top of `src/components/CodeWindow.jsx` to type your own code.
 
 **Images:** drop files into `public/images/` and reference them as `'/images/me.jpg'`.
 While a value is `null`, the dashed placeholder is shown.
@@ -39,7 +45,8 @@ add a `<symbol id="i-yourname">` and use `logo: 'yourname'` in `content.js`.
 
 | File | Purpose |
 | --- | --- |
-| `components/NeuralBackground.jsx` | Glowing node network: nodes breathe and fire, signals travel the links, hovering sends a pulsing wave from the pointer |
+| `components/NeuralBackground.jsx` | Glowing, connected node mesh that lights up around the pointer, fades into a trail and fires signals |
+| `components/CodeWindow.jsx` | Live typing code editor in the hero |
 | `components/Reveal.jsx` | Scroll-triggered entrances (`up`, `left`, `right`, `zoom`, `wipe`, shuffle) |
 | `components/Projects.jsx` | 3D ring that auto-rotates, with arrow controls |
 | `components/Certificates.jsx` | Deck where the top card flies off and drops to the back |

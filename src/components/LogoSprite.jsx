@@ -89,6 +89,76 @@ export default function LogoSprite() {
             <circle cx="19" cy="12" r="2" />
           </g>
         </symbol>
+        <symbol id="i-rest" viewBox="0 0 24 24">
+          <rect x="2" y="5" width="20" height="14" rx="4" fill="#0EA5E9" />
+          <text x="12" y="15.5" fontSize="8" fontWeight="700" textAnchor="middle" fontFamily="Poppins,sans-serif" fill="#fff">API</text>
+        </symbol>
+        <symbol id="i-postman" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="10" fill="#FF6C37" />
+          <path d="M7.5 16.5 15 9m0 0h-4.5M15 9v4.5" stroke="#fff" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" fill="none" />
+        </symbol>
+        <symbol id="i-netlify" viewBox="0 0 24 24">
+          <path fill="#00C7B7" d="M12 2 22 12 12 22 2 12z" />
+          <path d="M8.5 15.5v-7l7 7v-7" stroke="#fff" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" fill="none" />
+        </symbol>
+        <symbol id="i-json" viewBox="0 0 24 24">
+          <path d="M9 3Q6 3 6 7v2q0 3-2 3 2 0 2 3v2q0 4 3 4M15 3q3 0 3 4v2q0 3 2 3-2 0-2 3v2q0 4-3 4" stroke="#F59E0B" strokeWidth="1.8" strokeLinecap="round" fill="none" />
+        </symbol>
+        <symbol id="i-vite" viewBox="0 0 24 24">
+          <path fill="#8B5CF6" d="M20.5 4 12 21 3.5 4z" />
+          <path fill="#FBBF24" d="M13.5 3 8 12.5h3.5L10.5 19 16 9.5h-3.5z" />
+        </symbol>
+        <symbol id="i-vscode" viewBox="0 0 24 24">
+          <path fill="#0078D4" d="M17 2l5 2.5v15L17 22 8 13.5 4 16.5l-2-1v-7l2-1L8 10.5z" />
+          <path fill="#fff" fillOpacity=".35" d="M17 7v10l-5.5-5z" />
+        </symbol>
+        <symbol id="i-xcode" viewBox="0 0 24 24">
+          <rect x="2" y="2" width="20" height="20" rx="5" fill="#1575F9" />
+          <path d="M7 17.5 13.5 11" stroke="#fff" strokeWidth="2" strokeLinecap="round" />
+          <rect x="10.5" y="5.5" width="8" height="3.5" rx="1" transform="rotate(45 14.5 7.25)" fill="#fff" />
+        </symbol>
+        <symbol id="i-androidstudio" viewBox="0 0 24 24">
+          <path d="M5 16a7 7 0 0 1 14 0z" fill="#3DDC84" />
+          <path d="M8.5 9.5 7 7M15.5 9.5 17 7" stroke="#3DDC84" strokeWidth="1.5" strokeLinecap="round" />
+          <circle cx="9.5" cy="13" r=".9" fill="#073042" />
+          <circle cx="14.5" cy="13" r=".9" fill="#073042" />
+          <rect x="5" y="17.5" width="14" height="3" rx="1.5" fill="#3DDC84" opacity=".4" />
+        </symbol>
+        <symbol id="i-storyboard" viewBox="0 0 24 24">
+          <rect x="2" y="5" width="8" height="14" rx="2" fill="none" stroke="#0A84FF" strokeWidth="1.6" />
+          <rect x="14" y="5" width="8" height="14" rx="2" fill="#0A84FF" fillOpacity=".25" stroke="#0A84FF" strokeWidth="1.6" />
+          <path d="M10.5 12h3M12.5 10.5l1.5 1.5-1.5 1.5" stroke="#0A84FF" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" fill="none" />
+        </symbol>
+        <symbol id="i-bootstrap" viewBox="0 0 24 24">
+          <rect x="2" y="2" width="20" height="20" rx="5" fill="#7952B3" />
+          <text x="12" y="17.5" fontSize="13" fontWeight="700" textAnchor="middle" fontFamily="Poppins,sans-serif" fill="#fff">B</text>
+        </symbol>
+        <symbol id="i-mysql" viewBox="0 0 24 24">
+          <path d="M12 3C7.6 3 4.5 4.3 4.5 6s3.1 3 7.5 3 7.5-1.3 7.5-3S16.4 3 12 3z" fill="#00758F" />
+          <path d="M4.5 6v12c0 1.7 3.1 3 7.5 3s7.5-1.3 7.5-3V6c0 1.7-3.1 3-7.5 3S4.5 7.7 4.5 6z" fill="#00758F" fillOpacity=".75" />
+          <path d="M4.5 12c0 1.7 3.1 3 7.5 3s7.5-1.3 7.5-3" stroke="#F29111" strokeWidth="1.6" fill="none" />
+        </symbol>
+        <symbol id="i-mongodb" viewBox="0 0 24 24">
+          <path d="M12 2c3.5 3.8 5.5 7 5.5 10.5A5.5 5.5 0 0 1 13 17.9V22h-2v-4.1A5.5 5.5 0 0 1 6.5 12.5C6.5 9 8.5 5.800 12 2z" fill="#47A248" />
+          <path d="M12 6v15" stroke="#fff" strokeOpacity=".6" strokeWidth=".8" />
+        </symbol>
+        <symbol id="i-express" viewBox="0 0 24 24">
+          <rect x="2" y="2" width="20" height="20" rx="4" fill="#E5E7EB" />
+          <text x="12" y="16.5" fontSize="10" fontWeight="700" textAnchor="middle" fontFamily="Poppins,sans-serif" fill="#111">ex</text>
+        </symbol>
+        <symbol id="i-nodejs" viewBox="0 0 24 24">
+          <path d="M12 2l8.5 5v10L12 22l-8.5-5V7z" fill="#5FA04E" />
+          <text x="12" y="15.5" fontSize="8" fontWeight="700" textAnchor="middle" fontFamily="Poppins,sans-serif" fill="#fff">JS</text>
+        </symbol>
+        <symbol id="i-vercel" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="10" fill="#000" />
+          <path d="M12 7l5.5 9.5h-11z" fill="#fff" />
+        </symbol>
+        <symbol id="i-wamp" viewBox="0 0 24 24">
+          <rect x="2" y="2" width="20" height="20" rx="5" fill="#F58220" />
+          <text x="12" y="17" fontSize="11" fontWeight="700" textAnchor="middle" fontFamily="Poppins,sans-serif" fill="#fff">W</text>
+          <circle cx="18.5" cy="5.5" r="2.4" fill="#22C55E" stroke="#fff" strokeWidth="1" />
+        </symbol>
       </defs>
     </svg>
   )

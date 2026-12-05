@@ -5,7 +5,9 @@ import NeuralBackground from './components/NeuralBackground'
 import ScrollProgress from './components/ScrollProgress'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
+import LogoMarquee from './components/LogoMarquee'
 import About from './components/About'
+import Services from './components/Services'
 import Skills from './components/Skills'
 import Projects from './components/Projects'
 import Journey from './components/Journey'
@@ -22,7 +24,9 @@ export default function App() {
       <Navbar />
       <main>
         <Hero />
+        <LogoMarquee />
         <About />
+        <Services />
         <Skills />
         <Projects />
         <Journey />

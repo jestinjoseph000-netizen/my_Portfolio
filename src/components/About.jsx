@@ -48,6 +48,11 @@ export default function About() {
           <Reveal variant={null} className="wipe-wrap">
             <div className="wp">
               {about.paragraphs.map((p) => <p key={p}>{p}</p>)}
+              <div className="facts">
+                {about.facts.map((f) => (
+                  <div key={f.k}><b>{f.k}</b>{f.v}</div>
+                ))}
+              </div>
             </div>
           </Reveal>
           <div className="stats">

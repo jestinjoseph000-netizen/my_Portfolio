@@ -1,5 +1,9 @@
 import { useEffect, useRef } from 'react'
 import { profile } from '../data/content'
+import CodeWindow from './CodeWindow'
+import { Logo } from './LogoSprite'
+
+const ORBIT = ['flutter', 'react', 'py', 'git', 'supa', 'dart']
 
 export default function Hero() {
   const pw = useRef(null)
@@ -8,7 +12,7 @@ export default function Hero() {
   useEffect(() => {
     if (!matchMedia('(pointer:fine)').matches) return
     const onMove = (e) => {
-      if (pw.current) pw.current.style.transform = `translate(${(e.clientX / innerWidth - 0.5) * 20}px,${(e.clientY / innerHeight - 0.5) * 20}px)`
+      if (pw.current) pw.current.style.transform = `translate(${(e.clientX / innerWidth - 0.5) * 12}px,${(e.clientY / innerHeight - 0.5) * 12}px)`
     }
     addEventListener('mousemove', onMove)
     return () => removeEventListener('mousemove', onMove)
@@ -26,6 +30,7 @@ export default function Hero() {
           <p className="tag">{profile.tagline}</p>
           <div className="row">
             <a className="btn fill" href="#contact">Contact <i>→</i></a>
+            <a className="btn" href={profile.resume} download>Resume <i>↓</i></a>
             <a className="ico" href={profile.linkedin} aria-label="LinkedIn" target="_blank" rel="noreferrer">
               <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2zM4 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4z" /></svg>
             </a>
@@ -36,13 +41,21 @@ export default function Hero() {
               <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2" /><path d="m22 7-10 6L2 7" /></svg>
             </a>
           </div>
+          <CodeWindow />
         </div>
 
         <div className="pwrap" ref={pw}>
           <div className="orbit" />
+          <div className="orb">
+            {ORBIT.map((l, i) => (
+              <div className="bd" key={l} style={{ '--a': `${i * 60}deg` }}>
+                <div className="bi"><div className="bu"><Logo name={l} /></div></div>
+              </div>
+            ))}
+          </div>
           <div className="blob">
             {profile.heroPhoto ? (
-              <img src={profile.heroPhoto} alt={profile.name} />
+              <img src={profile.heroPhoto} alt={profile.name} style={profile.heroPhotoPosition ? { objectPosition: profile.heroPhotoPosition } : undefined} />
             ) : (
               <div>
                 <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" /><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8" /></svg>
